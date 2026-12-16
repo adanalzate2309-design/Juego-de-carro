@@ -242,6 +242,7 @@ function spawnEnemy() {
     }
 }
 
+
 function update() {
     if ((keys.ArrowLeft || keys.a) && player.x > 18) {
         player.x -= player.speed;
